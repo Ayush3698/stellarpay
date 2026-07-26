@@ -82,19 +82,21 @@ The app only ever talks to Horizon **testnet**
 
 **Wallet connected state**
 
-`![Wallet connected](./screenshots/wallet-connected.png)`
+<img width="1456" height="820" alt="image" src="https://github.com/user-attachments/assets/d558a5ad-e4e8-49af-9b22-0d3bcb40154e" />
 
 **Balance displayed**
 
-`![Balance displayed](./screenshots/balance-displayed.png)`
+<img width="1456" height="820" alt="image" src="https://github.com/user-attachments/assets/f8b99949-f060-4d72-b23a-e4bdbca5c345" />
 
 **Successful testnet transaction**
 
-`![Transaction success](./screenshots/transaction-success.png)`
+<img width="1456" height="820" alt="image" src="https://github.com/user-attachments/assets/ef41b3b3-f22b-4dce-8d07-8a75c0fac1f0" />
+
 
 **Transaction result shown to the user**
 
-`![Transaction result](./screenshots/transaction-result.png)`
+<img width="1456" height="820" alt="image" src="https://github.com/user-attachments/assets/1e0dec6b-fc16-4cb8-9f11-6c2ab6a817bb" />
+
 
 ## Notes
 
